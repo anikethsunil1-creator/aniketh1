@@ -1,0 +1,5 @@
+#!/bin/bash
+echo "Name: Aniketh sunil"
+echo "Roll No: 9"
+echo "Class: EV4"
+echo "Date: $(date)"
